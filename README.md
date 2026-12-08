@@ -29,7 +29,7 @@ Programa de terminal para controlar o estoque de um almoxarifado: cadastro de it
 
 - **Python** — Santander Open Academy (2026)
 - **SEO e Marketing de Conteúdo** — Santander Open Academy (2026)
-- **Storytelling para marketing digital** — Santander Open Academy (2026)
+- **Storytelling para Marketing Digital** — Santander Open Academy (2026)
 
 ## 📫 Onde me encontrar
 
